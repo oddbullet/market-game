@@ -7,12 +7,16 @@
     "url": "https://github.com/oddbullet/market-game"
   },
   "type": "commonjs",
-  "main": "main.js",
+  "main": "dist/main.js",
   "scripts": {
-    "start": "electron .",
-    "test": "test"
+    "start": "npm run build && electron .",
+    "test": "test",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "electron": "^45.8.2"
+    "@types/node": "^24.19.5",
+    "electron": "^45.8.2",
+    "typescript": "^7.1.2"
   }
 }
