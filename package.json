@@ -9,6 +9,10 @@
   "type": "commonjs",
   "main": "main.js",
   "scripts": {
+    "start": "electron .",
     "test": "test"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2"
   }
 }
