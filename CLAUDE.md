@@ -34,6 +34,14 @@ Not in scope yet: bonds, high-yield savings accounts (HYSA), CDs, market events,
 - `npm start`: build, then launch the app. It keeps running until it is closed.
 - `npm test`: placeholder that always fails. No test runner is set up yet.
 
+## Branches and versions
+
+- `main` is the only long-lived branch. It can be unfinished, but it must always run.
+- Do work on short-lived branches from `main`, and merge them back through a pull request.
+- Name branches `type/short-description`, using `feature/`, `fix/`, `refactor/`, `chore/`, or `docs/`. Example: `feature/buy-shares`.
+- Mark releases with an annotated tag on `main`. Milestone 1 will be `v0.1.0`, the first version.
+- Undo a bad change on `main` with `git revert`. Never force-push `main`.
+
 ## Design rules
 
 - Keep the simulation (prices, trades, portfolio) in plain TypeScript modules that don't import Electron or touch the DOM, so it can be tested without launching the app. The UI displays state and sends player actions; it doesn't contain market rules.
