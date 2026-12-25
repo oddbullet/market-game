@@ -1,4 +1,5 @@
-import { createMarket, tick } from "./market";
+import { createMarket, tick } from "./simulation/market";
+import { formatDollars } from "./util/format";
 
 const TICK_DELAY_MS = 500;
 
@@ -7,8 +8,7 @@ const market = createMarket();
 setInterval(() => {
     tick(market, Math.random);
 
+    for (const company of market.companies) {
+        console.log(`Tick ${market.tickCount}: ${company.name} ${formatDollars(company.priceCents)}`);
+    }
 }, TICK_DELAY_MS);
-
-function formatDollars(cents: number): string {
-    return `$${(cents / 100).toFixed(2)}`;
-}

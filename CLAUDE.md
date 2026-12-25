@@ -32,7 +32,7 @@ Not in scope yet: bonds, high-yield savings accounts (HYSA), CDs, market events,
 - `npm run typecheck`: check types without building
 - `npm run build`: compile to `dist/`
 - `npm start`: build, then launch the app. It keeps running until it is closed.
-- `npm test`: placeholder that always fails. No test runner is set up yet.
+- `npm test`: run the Vitest tests in `src/` once. Test files are named `*.test.ts`.
 
 ## Branches and versions
 
